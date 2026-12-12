@@ -1,0 +1,8 @@
+{
+  "id": "paper-v1-rounded",
+  "label": "Paper evaluation · rounded scores",
+  "sourcePrecision": 3,
+  "scopeOrder": ["global", "avenue", "shanghaitech", "streetscene", "complexvad"],
+  "provenance": "Published paper tables: Table 3 (dataset-specific) and Table 20 (four-dataset mean)",
+  "note": "Global scores are transcribed from Table 20, not recalculated from rounded dataset rows. These are paper evaluations, not independently container-verified submissions."
+}

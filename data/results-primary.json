@@ -1,0 +1,1293 @@
+{
+  "release_id": "paper-v1-rounded",
+  "source_precision": 3,
+  "sources": [
+    {
+      "path": "paper/latex/main_table.tex",
+      "sha256": "a703ea668f821d6e1c7a8759cefa9e98b4e71482b81ed86a608a07344416e323",
+      "table": "Table 3 · tab:main_results"
+    },
+    {
+      "path": "paper/latex/X_suppl.tex",
+      "sha256": "695477ff43e20528a96b504b7ec01c384c22789bbfb4c06d961f2ad4eeb7c86c",
+      "table": "Table 20 · tab:supp_global_primary"
+    }
+  ],
+  "rows": [
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "avenue",
+      "method_id": "qvad",
+      "metrics": {
+        "auroc": 0.763,
+        "ap": 0.534,
+        "seg05": 0.128,
+        "bertr": 0.302,
+        "judgeq": 2.66,
+        "judgesame": 0.447,
+        "judgef1": 0.22,
+        "assert": 0.596,
+        "false": 0.039
+      },
+      "provenance": "Table 3 · tab:main_results"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "avenue",
+      "method_id": "latern",
+      "metrics": {
+        "auroc": 0.714,
+        "ap": 0.592,
+        "seg05": 0.255,
+        "bertr": 0.509,
+        "judgeq": 2.681,
+        "judgesame": 0.468,
+        "judgef1": 0.345,
+        "assert": 0.915,
+        "false": 0.625
+      },
+      "provenance": "Table 3 · tab:main_results"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "avenue",
+      "method_id": "vadtree",
+      "metrics": {
+        "auroc": 0.541,
+        "ap": 0.285,
+        "seg05": null,
+        "bertr": 0.336,
+        "judgeq": 3.128,
+        "judgesame": 0.681,
+        "judgef1": 0.373,
+        "assert": null,
+        "false": null
+      },
+      "provenance": "Table 3 · tab:main_results"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "avenue",
+      "method_id": "zs-qwen35",
+      "metrics": {
+        "auroc": 0.62,
+        "ap": 0.341,
+        "seg05": 0.106,
+        "bertr": 0.523,
+        "judgeq": 2.34,
+        "judgesame": 0.34,
+        "judgef1": 0.265,
+        "assert": 0.298,
+        "false": 0
+      },
+      "provenance": "Table 3 · tab:main_results"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "avenue",
+      "method_id": "zs-llava-video",
+      "metrics": {
+        "auroc": 0.526,
+        "ap": 0.271,
+        "seg05": 0,
+        "bertr": 0.463,
+        "judgeq": 2.191,
+        "judgesame": 0.362,
+        "judgef1": 0.286,
+        "assert": 0.021,
+        "false": 0
+      },
+      "provenance": "Table 3 · tab:main_results"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "avenue",
+      "method_id": "anomalyruler",
+      "metrics": {
+        "auroc": 0.637,
+        "ap": 0.335,
+        "seg05": 0.106,
+        "bertr": 0.254,
+        "judgeq": 2.128,
+        "judgesame": 0.298,
+        "judgef1": 0.258,
+        "assert": 0.66,
+        "false": 0.13
+      },
+      "provenance": "Table 3 · tab:main_results"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "avenue",
+      "method_id": "anomalyruler-api",
+      "metrics": {
+        "auroc": 0.621,
+        "ap": 0.452,
+        "seg05": 0.064,
+        "bertr": 0.125,
+        "judgeq": 1.723,
+        "judgesame": 0.298,
+        "judgef1": 0.233,
+        "assert": 0.872,
+        "false": 0.146
+      },
+      "provenance": "Table 3 · tab:main_results"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "avenue",
+      "method_id": "csivad",
+      "metrics": {
+        "auroc": 0.702,
+        "ap": 0.433,
+        "seg05": 0.043,
+        "bertr": 0.278,
+        "judgeq": 2.234,
+        "judgesame": 0.404,
+        "judgef1": 0.406,
+        "assert": 0.872,
+        "false": 0.432
+      },
+      "provenance": "Table 3 · tab:main_results"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "avenue",
+      "method_id": "eventvad",
+      "metrics": {
+        "auroc": 0.54,
+        "ap": 0.265,
+        "seg05": 0,
+        "bertr": 0.32,
+        "judgeq": 2.298,
+        "judgesame": 0.383,
+        "judgef1": 0.411,
+        "assert": 0.064,
+        "false": 0
+      },
+      "provenance": "Table 3 · tab:main_results"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "avenue",
+      "method_id": "flashback",
+      "metrics": {
+        "auroc": 0.705,
+        "ap": 0.496,
+        "seg05": 0.149,
+        "bertr": 0.237,
+        "judgeq": 2.085,
+        "judgesame": 0.298,
+        "judgef1": 0.306,
+        "assert": 0.383,
+        "false": 0.01
+      },
+      "provenance": "Table 3 · tab:main_results"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "avenue",
+      "method_id": "zs-gemma4",
+      "metrics": {
+        "auroc": 0.56,
+        "ap": 0.286,
+        "seg05": 0.149,
+        "bertr": 0.426,
+        "judgeq": 1.872,
+        "judgesame": 0.213,
+        "judgef1": 0.158,
+        "assert": 0.277,
+        "false": 0.013
+      },
+      "provenance": "Table 3 · tab:main_results"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "avenue",
+      "method_id": "corevad",
+      "metrics": {
+        "auroc": 0.522,
+        "ap": 0.307,
+        "seg05": 0.085,
+        "bertr": 0.456,
+        "judgeq": 1.915,
+        "judgesame": 0.277,
+        "judgef1": 0.303,
+        "assert": 0.277,
+        "false": 0.035
+      },
+      "provenance": "Table 3 · tab:main_results"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "avenue",
+      "method_id": "lavad",
+      "metrics": {
+        "auroc": 0.531,
+        "ap": 0.255,
+        "seg05": null,
+        "bertr": 0.373,
+        "judgeq": 1.404,
+        "judgesame": 0.085,
+        "judgef1": 0.102,
+        "assert": null,
+        "false": null
+      },
+      "provenance": "Table 3 · tab:main_results"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "avenue",
+      "method_id": "holmesvau",
+      "metrics": {
+        "auroc": 0.569,
+        "ap": 0.36,
+        "seg05": 0,
+        "bertr": 0.309,
+        "judgeq": 1.277,
+        "judgesame": 0.043,
+        "judgef1": 0.067,
+        "assert": 0,
+        "false": 0
+      },
+      "provenance": "Table 3 · tab:main_results"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "avenue",
+      "method_id": "vera",
+      "metrics": {
+        "auroc": 0.61,
+        "ap": 0.321,
+        "seg05": 0.064,
+        "bertr": 0.247,
+        "judgeq": 1.34,
+        "judgesame": 0.106,
+        "judgef1": 0.057,
+        "assert": 0.426,
+        "false": 0.09
+      },
+      "provenance": "Table 3 · tab:main_results"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "shanghaitech",
+      "method_id": "qvad",
+      "metrics": {
+        "auroc": 0.553,
+        "ap": 0.483,
+        "seg05": 0.062,
+        "bertr": 0.299,
+        "judgeq": 3.062,
+        "judgesame": 0.6,
+        "judgef1": 0.482,
+        "assert": 0.569,
+        "false": 0.027
+      },
+      "provenance": "Table 3 · tab:main_results"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "shanghaitech",
+      "method_id": "latern",
+      "metrics": {
+        "auroc": 0.715,
+        "ap": 0.671,
+        "seg05": 0.215,
+        "bertr": 0.474,
+        "judgeq": 3.069,
+        "judgesame": 0.6,
+        "judgef1": 0.424,
+        "assert": 0.908,
+        "false": 0.466
+      },
+      "provenance": "Table 3 · tab:main_results"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "shanghaitech",
+      "method_id": "vadtree",
+      "metrics": {
+        "auroc": 0.482,
+        "ap": 0.431,
+        "seg05": null,
+        "bertr": 0.288,
+        "judgeq": 2.585,
+        "judgesame": 0.485,
+        "judgef1": 0.363,
+        "assert": null,
+        "false": null
+      },
+      "provenance": "Table 3 · tab:main_results"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "shanghaitech",
+      "method_id": "zs-qwen35",
+      "metrics": {
+        "auroc": 0.515,
+        "ap": 0.434,
+        "seg05": 0.062,
+        "bertr": 0.485,
+        "judgeq": 2.408,
+        "judgesame": 0.423,
+        "judgef1": 0.468,
+        "assert": 0.138,
+        "false": 0
+      },
+      "provenance": "Table 3 · tab:main_results"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "shanghaitech",
+      "method_id": "zs-llava-video",
+      "metrics": {
+        "auroc": 0.501,
+        "ap": 0.426,
+        "seg05": 0.023,
+        "bertr": 0.437,
+        "judgeq": 2.238,
+        "judgesame": 0.354,
+        "judgef1": 0.361,
+        "assert": 0.038,
+        "false": 0.006
+      },
+      "provenance": "Table 3 · tab:main_results"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "shanghaitech",
+      "method_id": "anomalyruler",
+      "metrics": {
+        "auroc": 0.726,
+        "ap": 0.66,
+        "seg05": 0.3,
+        "bertr": 0.221,
+        "judgeq": 2.638,
+        "judgesame": 0.477,
+        "judgef1": 0.279,
+        "assert": 0.815,
+        "false": 0.085
+      },
+      "provenance": "Table 3 · tab:main_results"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "shanghaitech",
+      "method_id": "anomalyruler-api",
+      "metrics": {
+        "auroc": 0.847,
+        "ap": 0.829,
+        "seg05": 0.231,
+        "bertr": 0.152,
+        "judgeq": 2.377,
+        "judgesame": 0.477,
+        "judgef1": 0.364,
+        "assert": 0.954,
+        "false": 0.061
+      },
+      "provenance": "Table 3 · tab:main_results"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "shanghaitech",
+      "method_id": "csivad",
+      "metrics": {
+        "auroc": 0.523,
+        "ap": 0.446,
+        "seg05": 0.038,
+        "bertr": 0.221,
+        "judgeq": 1.685,
+        "judgesame": 0.215,
+        "judgef1": 0.298,
+        "assert": 0.485,
+        "false": 0.341
+      },
+      "provenance": "Table 3 · tab:main_results"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "shanghaitech",
+      "method_id": "eventvad",
+      "metrics": {
+        "auroc": 0.537,
+        "ap": 0.448,
+        "seg05": 0,
+        "bertr": 0.306,
+        "judgeq": 2.1,
+        "judgesame": 0.323,
+        "judgef1": 0.27,
+        "assert": 0.015,
+        "false": 0
+      },
+      "provenance": "Table 3 · tab:main_results"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "shanghaitech",
+      "method_id": "flashback",
+      "metrics": {
+        "auroc": 0.63,
+        "ap": 0.57,
+        "seg05": 0.069,
+        "bertr": 0.276,
+        "judgeq": 1.731,
+        "judgesame": 0.192,
+        "judgef1": 0.198,
+        "assert": 0.192,
+        "false": 0.005
+      },
+      "provenance": "Table 3 · tab:main_results"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "shanghaitech",
+      "method_id": "zs-gemma4",
+      "metrics": {
+        "auroc": 0.506,
+        "ap": 0.428,
+        "seg05": 0.046,
+        "bertr": 0.444,
+        "judgeq": 1.846,
+        "judgesame": 0.223,
+        "judgef1": 0.215,
+        "assert": 0.085,
+        "false": 0.013
+      },
+      "provenance": "Table 3 · tab:main_results"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "shanghaitech",
+      "method_id": "corevad",
+      "metrics": {
+        "auroc": 0.484,
+        "ap": 0.448,
+        "seg05": 0.1,
+        "bertr": 0.452,
+        "judgeq": 1.677,
+        "judgesame": 0.185,
+        "judgef1": 0.141,
+        "assert": 0.223,
+        "false": 0.022
+      },
+      "provenance": "Table 3 · tab:main_results"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "shanghaitech",
+      "method_id": "lavad",
+      "metrics": {
+        "auroc": 0.478,
+        "ap": 0.406,
+        "seg05": null,
+        "bertr": 0.377,
+        "judgeq": 1.754,
+        "judgesame": 0.215,
+        "judgef1": 0.158,
+        "assert": null,
+        "false": null
+      },
+      "provenance": "Table 3 · tab:main_results"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "shanghaitech",
+      "method_id": "holmesvau",
+      "metrics": {
+        "auroc": 0.465,
+        "ap": 0.392,
+        "seg05": 0.015,
+        "bertr": 0.264,
+        "judgeq": 1.346,
+        "judgesame": 0.062,
+        "judgef1": 0.043,
+        "assert": 0.038,
+        "false": 0
+      },
+      "provenance": "Table 3 · tab:main_results"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "shanghaitech",
+      "method_id": "vera",
+      "metrics": {
+        "auroc": 0.517,
+        "ap": 0.491,
+        "seg05": 0.038,
+        "bertr": 0.15,
+        "judgeq": 1.023,
+        "judgesame": 0.008,
+        "judgef1": 0.016,
+        "assert": 0.269,
+        "false": 0.079
+      },
+      "provenance": "Table 3 · tab:main_results"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "streetscene",
+      "method_id": "qvad",
+      "metrics": {
+        "auroc": 0.568,
+        "ap": 0.328,
+        "seg05": 0.141,
+        "bertr": 0.272,
+        "judgeq": 2.059,
+        "judgesame": 0.263,
+        "judgef1": 0.18,
+        "assert": 0.38,
+        "false": 0.078
+      },
+      "provenance": "Table 3 · tab:main_results"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "streetscene",
+      "method_id": "latern",
+      "metrics": {
+        "auroc": 0.524,
+        "ap": 0.346,
+        "seg05": 0.229,
+        "bertr": 0.464,
+        "judgeq": 1.678,
+        "judgesame": 0.176,
+        "judgef1": 0.082,
+        "assert": 0.873,
+        "false": 0.373
+      },
+      "provenance": "Table 3 · tab:main_results"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "streetscene",
+      "method_id": "vadtree",
+      "metrics": {
+        "auroc": 0.526,
+        "ap": 0.322,
+        "seg05": null,
+        "bertr": 0.222,
+        "judgeq": 1.537,
+        "judgesame": 0.112,
+        "judgef1": 0.033,
+        "assert": null,
+        "false": null
+      },
+      "provenance": "Table 3 · tab:main_results"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "streetscene",
+      "method_id": "zs-qwen35",
+      "metrics": {
+        "auroc": 0.51,
+        "ap": 0.31,
+        "seg05": 0.029,
+        "bertr": 0.489,
+        "judgeq": 1.527,
+        "judgesame": 0.083,
+        "judgef1": 0.075,
+        "assert": 0.146,
+        "false": 0.006
+      },
+      "provenance": "Table 3 · tab:main_results"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "streetscene",
+      "method_id": "zs-llava-video",
+      "metrics": {
+        "auroc": 0.499,
+        "ap": 0.3,
+        "seg05": 0,
+        "bertr": 0.448,
+        "judgeq": 1.444,
+        "judgesame": 0.054,
+        "judgef1": 0.06,
+        "assert": 0.063,
+        "false": 0.015
+      },
+      "provenance": "Table 3 · tab:main_results"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "streetscene",
+      "method_id": "anomalyruler",
+      "metrics": {
+        "auroc": 0.457,
+        "ap": 0.284,
+        "seg05": 0.088,
+        "bertr": 0.248,
+        "judgeq": 1.302,
+        "judgesame": 0.054,
+        "judgef1": 0.048,
+        "assert": 0.639,
+        "false": 0.123
+      },
+      "provenance": "Table 3 · tab:main_results"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "streetscene",
+      "method_id": "anomalyruler-api",
+      "metrics": {
+        "auroc": 0.513,
+        "ap": 0.299,
+        "seg05": 0.083,
+        "bertr": 0.231,
+        "judgeq": 1.688,
+        "judgesame": 0.19,
+        "judgef1": 0.048,
+        "assert": 0.61,
+        "false": 0.131
+      },
+      "provenance": "Table 3 · tab:main_results"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "streetscene",
+      "method_id": "csivad",
+      "metrics": {
+        "auroc": 0.474,
+        "ap": 0.295,
+        "seg05": 0.122,
+        "bertr": 0.314,
+        "judgeq": 1.624,
+        "judgesame": 0.166,
+        "judgef1": 0.051,
+        "assert": 0.946,
+        "false": 0.715
+      },
+      "provenance": "Table 3 · tab:main_results"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "streetscene",
+      "method_id": "eventvad",
+      "metrics": {
+        "auroc": 0.532,
+        "ap": 0.316,
+        "seg05": 0,
+        "bertr": 0.316,
+        "judgeq": 1.473,
+        "judgesame": 0.073,
+        "judgef1": 0.043,
+        "assert": 0,
+        "false": 0
+      },
+      "provenance": "Table 3 · tab:main_results"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "streetscene",
+      "method_id": "flashback",
+      "metrics": {
+        "auroc": 0.522,
+        "ap": 0.319,
+        "seg05": 0,
+        "bertr": 0.327,
+        "judgeq": 1.332,
+        "judgesame": 0.054,
+        "judgef1": 0.032,
+        "assert": 0.039,
+        "false": 0.001
+      },
+      "provenance": "Table 3 · tab:main_results"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "streetscene",
+      "method_id": "zs-gemma4",
+      "metrics": {
+        "auroc": 0.497,
+        "ap": 0.3,
+        "seg05": 0.005,
+        "bertr": 0.365,
+        "judgeq": 1.185,
+        "judgesame": 0.02,
+        "judgef1": 0.018,
+        "assert": 0.093,
+        "false": 0.02
+      },
+      "provenance": "Table 3 · tab:main_results"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "streetscene",
+      "method_id": "corevad",
+      "metrics": {
+        "auroc": 0.572,
+        "ap": 0.317,
+        "seg05": 0.005,
+        "bertr": 0.509,
+        "judgeq": 1.224,
+        "judgesame": 0.01,
+        "judgef1": 0.036,
+        "assert": 0.161,
+        "false": 0.052
+      },
+      "provenance": "Table 3 · tab:main_results"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "streetscene",
+      "method_id": "lavad",
+      "metrics": {
+        "auroc": 0.592,
+        "ap": 0.421,
+        "seg05": null,
+        "bertr": 0.396,
+        "judgeq": 1.278,
+        "judgesame": 0.034,
+        "judgef1": 0.035,
+        "assert": null,
+        "false": null
+      },
+      "provenance": "Table 3 · tab:main_results"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "streetscene",
+      "method_id": "holmesvau",
+      "metrics": {
+        "auroc": 0.533,
+        "ap": 0.324,
+        "seg05": 0,
+        "bertr": 0.249,
+        "judgeq": 1.024,
+        "judgesame": 0.005,
+        "judgef1": 0.003,
+        "assert": 0.01,
+        "false": 0
+      },
+      "provenance": "Table 3 · tab:main_results"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "streetscene",
+      "method_id": "vera",
+      "metrics": {
+        "auroc": 0.488,
+        "ap": 0.282,
+        "seg05": 0,
+        "bertr": 0.163,
+        "judgeq": 1.063,
+        "judgesame": 0.01,
+        "judgef1": 0.008,
+        "assert": 0.151,
+        "false": 0.032
+      },
+      "provenance": "Table 3 · tab:main_results"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "complexvad",
+      "method_id": "qvad",
+      "metrics": {
+        "auroc": 0.714,
+        "ap": 0.421,
+        "seg05": 0.041,
+        "bertr": 0.327,
+        "judgeq": 2.533,
+        "judgesame": 0.426,
+        "judgef1": 0.295,
+        "assert": 0.32,
+        "false": 0.006
+      },
+      "provenance": "Table 3 · tab:main_results"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "complexvad",
+      "method_id": "latern",
+      "metrics": {
+        "auroc": 0.568,
+        "ap": 0.22,
+        "seg05": 0.066,
+        "bertr": 0.425,
+        "judgeq": 1.951,
+        "judgesame": 0.246,
+        "judgef1": 0.2,
+        "assert": 0.975,
+        "false": 0.524
+      },
+      "provenance": "Table 3 · tab:main_results"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "complexvad",
+      "method_id": "vadtree",
+      "metrics": {
+        "auroc": 0.446,
+        "ap": 0.152,
+        "seg05": null,
+        "bertr": 0.206,
+        "judgeq": 1.361,
+        "judgesame": 0.074,
+        "judgef1": 0.063,
+        "assert": null,
+        "false": null
+      },
+      "provenance": "Table 3 · tab:main_results"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "complexvad",
+      "method_id": "zs-qwen35",
+      "metrics": {
+        "auroc": 0.502,
+        "ap": 0.176,
+        "seg05": 0.025,
+        "bertr": 0.448,
+        "judgeq": 1.82,
+        "judgesame": 0.172,
+        "judgef1": 0.185,
+        "assert": 0.148,
+        "false": 0.004
+      },
+      "provenance": "Table 3 · tab:main_results"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "complexvad",
+      "method_id": "zs-llava-video",
+      "metrics": {
+        "auroc": 0.503,
+        "ap": 0.177,
+        "seg05": 0.025,
+        "bertr": 0.419,
+        "judgeq": 1.844,
+        "judgesame": 0.221,
+        "judgef1": 0.211,
+        "assert": 0.131,
+        "false": 0.004
+      },
+      "provenance": "Table 3 · tab:main_results"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "complexvad",
+      "method_id": "anomalyruler",
+      "metrics": {
+        "auroc": 0.601,
+        "ap": 0.327,
+        "seg05": 0.221,
+        "bertr": 0.21,
+        "judgeq": 1.582,
+        "judgesame": 0.139,
+        "judgef1": 0.125,
+        "assert": 0.951,
+        "false": 0.141
+      },
+      "provenance": "Table 3 · tab:main_results"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "complexvad",
+      "method_id": "anomalyruler-api",
+      "metrics": {
+        "auroc": 0.608,
+        "ap": 0.259,
+        "seg05": 0.205,
+        "bertr": 0.18,
+        "judgeq": 1.623,
+        "judgesame": 0.156,
+        "judgef1": 0.115,
+        "assert": 0.77,
+        "false": 0.06
+      },
+      "provenance": "Table 3 · tab:main_results"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "complexvad",
+      "method_id": "csivad",
+      "metrics": {
+        "auroc": 0.548,
+        "ap": 0.207,
+        "seg05": 0.123,
+        "bertr": 0.273,
+        "judgeq": 1.82,
+        "judgesame": 0.23,
+        "judgef1": 0.232,
+        "assert": 0.852,
+        "false": 0.371
+      },
+      "provenance": "Table 3 · tab:main_results"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "complexvad",
+      "method_id": "eventvad",
+      "metrics": {
+        "auroc": 0.561,
+        "ap": 0.197,
+        "seg05": 0,
+        "bertr": 0.323,
+        "judgeq": 1.402,
+        "judgesame": 0.057,
+        "judgef1": 0.084,
+        "assert": 0.016,
+        "false": 0.002
+      },
+      "provenance": "Table 3 · tab:main_results"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "complexvad",
+      "method_id": "flashback",
+      "metrics": {
+        "auroc": 0.51,
+        "ap": 0.187,
+        "seg05": 0.008,
+        "bertr": 0.251,
+        "judgeq": 1.475,
+        "judgesame": 0.098,
+        "judgef1": 0.145,
+        "assert": 0.148,
+        "false": 0.001
+      },
+      "provenance": "Table 3 · tab:main_results"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "complexvad",
+      "method_id": "zs-gemma4",
+      "metrics": {
+        "auroc": 0.501,
+        "ap": 0.175,
+        "seg05": 0,
+        "bertr": 0.386,
+        "judgeq": 1.582,
+        "judgesame": 0.115,
+        "judgef1": 0.102,
+        "assert": 0.139,
+        "false": 0.008
+      },
+      "provenance": "Table 3 · tab:main_results"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "complexvad",
+      "method_id": "corevad",
+      "metrics": {
+        "auroc": 0.551,
+        "ap": 0.213,
+        "seg05": 0.041,
+        "bertr": 0.423,
+        "judgeq": 1.393,
+        "judgesame": 0.057,
+        "judgef1": 0.081,
+        "assert": 0.213,
+        "false": 0.004
+      },
+      "provenance": "Table 3 · tab:main_results"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "complexvad",
+      "method_id": "lavad",
+      "metrics": {
+        "auroc": 0.604,
+        "ap": 0.238,
+        "seg05": null,
+        "bertr": 0.345,
+        "judgeq": 1.361,
+        "judgesame": 0.049,
+        "judgef1": 0.042,
+        "assert": null,
+        "false": null
+      },
+      "provenance": "Table 3 · tab:main_results"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "complexvad",
+      "method_id": "holmesvau",
+      "metrics": {
+        "auroc": 0.463,
+        "ap": 0.154,
+        "seg05": 0.008,
+        "bertr": 0.232,
+        "judgeq": 1.131,
+        "judgesame": 0.008,
+        "judgef1": 0.015,
+        "assert": 0.008,
+        "false": 0
+      },
+      "provenance": "Table 3 · tab:main_results"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "complexvad",
+      "method_id": "vera",
+      "metrics": {
+        "auroc": 0.545,
+        "ap": 0.201,
+        "seg05": 0.09,
+        "bertr": 0.214,
+        "judgeq": 1.32,
+        "judgesame": 0.115,
+        "judgef1": 0.048,
+        "assert": 0.582,
+        "false": 0.055
+      },
+      "provenance": "Table 3 · tab:main_results"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "global",
+      "method_id": "anomalyruler",
+      "metrics": {
+        "auroc": 0.605,
+        "ap": 0.401,
+        "bertr": 0.233,
+        "judgeq": 1.913,
+        "judgesame": 0.242,
+        "judgef1": 0.177,
+        "seg05": 0.179,
+        "assert": 0.766,
+        "false": 0.12
+      },
+      "provenance": "Table 20 · tab:supp_global_primary"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "global",
+      "method_id": "anomalyruler-api",
+      "metrics": {
+        "auroc": 0.647,
+        "ap": 0.46,
+        "bertr": 0.172,
+        "judgeq": 1.853,
+        "judgesame": 0.28,
+        "judgef1": 0.19,
+        "seg05": 0.146,
+        "assert": 0.802,
+        "false": 0.1
+      },
+      "provenance": "Table 20 · tab:supp_global_primary"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "global",
+      "method_id": "corevad",
+      "metrics": {
+        "auroc": 0.532,
+        "ap": 0.321,
+        "bertr": 0.46,
+        "judgeq": 1.552,
+        "judgesame": 0.132,
+        "judgef1": 0.14,
+        "seg05": 0.058,
+        "assert": 0.218,
+        "false": 0.028
+      },
+      "provenance": "Table 20 · tab:supp_global_primary"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "global",
+      "method_id": "csivad",
+      "metrics": {
+        "auroc": 0.562,
+        "ap": 0.346,
+        "bertr": 0.272,
+        "judgeq": 1.841,
+        "judgesame": 0.254,
+        "judgef1": 0.247,
+        "seg05": 0.081,
+        "assert": 0.789,
+        "false": 0.465
+      },
+      "provenance": "Table 20 · tab:supp_global_primary"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "global",
+      "method_id": "eventvad",
+      "metrics": {
+        "auroc": 0.543,
+        "ap": 0.306,
+        "bertr": 0.316,
+        "judgeq": 1.818,
+        "judgesame": 0.209,
+        "judgef1": 0.202,
+        "seg05": 0,
+        "assert": 0.024,
+        "false": 0
+      },
+      "provenance": "Table 20 · tab:supp_global_primary"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "global",
+      "method_id": "flashback",
+      "metrics": {
+        "auroc": 0.592,
+        "ap": 0.393,
+        "bertr": 0.273,
+        "judgeq": 1.656,
+        "judgesame": 0.161,
+        "judgef1": 0.171,
+        "seg05": 0.057,
+        "assert": 0.19,
+        "false": 0.004
+      },
+      "provenance": "Table 20 · tab:supp_global_primary"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "global",
+      "method_id": "holmesvau",
+      "metrics": {
+        "auroc": 0.508,
+        "ap": 0.308,
+        "bertr": 0.263,
+        "judgeq": 1.195,
+        "judgesame": 0.029,
+        "judgef1": 0.032,
+        "seg05": 0.006,
+        "assert": 0.014,
+        "false": 0
+      },
+      "provenance": "Table 20 · tab:supp_global_primary"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "global",
+      "method_id": "latern",
+      "metrics": {
+        "auroc": 0.63,
+        "ap": 0.457,
+        "bertr": 0.468,
+        "judgeq": 2.345,
+        "judgesame": 0.372,
+        "judgef1": 0.263,
+        "seg05": 0.191,
+        "assert": 0.918,
+        "false": 0.497
+      },
+      "provenance": "Table 20 · tab:supp_global_primary"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "global",
+      "method_id": "lavad",
+      "metrics": {
+        "auroc": 0.551,
+        "ap": 0.33,
+        "bertr": 0.373,
+        "judgeq": 1.449,
+        "judgesame": 0.096,
+        "judgef1": 0.084,
+        "seg05": null,
+        "assert": null,
+        "false": null
+      },
+      "provenance": "Table 20 · tab:supp_global_primary"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "global",
+      "method_id": "qvad",
+      "metrics": {
+        "auroc": 0.649,
+        "ap": 0.442,
+        "bertr": 0.3,
+        "judgeq": 2.578,
+        "judgesame": 0.434,
+        "judgef1": 0.294,
+        "seg05": 0.093,
+        "assert": 0.466,
+        "false": 0.037
+      },
+      "provenance": "Table 20 · tab:supp_global_primary"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "global",
+      "method_id": "vadtree",
+      "metrics": {
+        "auroc": 0.499,
+        "ap": 0.298,
+        "bertr": 0.263,
+        "judgeq": 2.152,
+        "judgesame": 0.338,
+        "judgef1": 0.208,
+        "seg05": null,
+        "assert": null,
+        "false": null
+      },
+      "provenance": "Table 20 · tab:supp_global_primary"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "global",
+      "method_id": "vera",
+      "metrics": {
+        "auroc": 0.54,
+        "ap": 0.323,
+        "bertr": 0.194,
+        "judgeq": 1.187,
+        "judgesame": 0.06,
+        "judgef1": 0.032,
+        "seg05": 0.048,
+        "assert": 0.357,
+        "false": 0.064
+      },
+      "provenance": "Table 20 · tab:supp_global_primary"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "global",
+      "method_id": "zs-gemma4",
+      "metrics": {
+        "auroc": 0.516,
+        "ap": 0.297,
+        "bertr": 0.406,
+        "judgeq": 1.621,
+        "judgesame": 0.143,
+        "judgef1": 0.123,
+        "seg05": 0.05,
+        "assert": 0.148,
+        "false": 0.014
+      },
+      "provenance": "Table 20 · tab:supp_global_primary"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "global",
+      "method_id": "zs-llava-video",
+      "metrics": {
+        "auroc": 0.507,
+        "ap": 0.293,
+        "bertr": 0.442,
+        "judgeq": 1.93,
+        "judgesame": 0.248,
+        "judgef1": 0.229,
+        "seg05": 0.012,
+        "assert": 0.064,
+        "false": 0.007
+      },
+      "provenance": "Table 20 · tab:supp_global_primary"
+    },
+    {
+      "release_id": "paper-v1-rounded",
+      "scope_id": "global",
+      "method_id": "zs-qwen35",
+      "metrics": {
+        "auroc": 0.537,
+        "ap": 0.315,
+        "bertr": 0.486,
+        "judgeq": 2.024,
+        "judgesame": 0.255,
+        "judgef1": 0.248,
+        "seg05": 0.055,
+        "assert": 0.183,
+        "false": 0.003
+      },
+      "provenance": "Table 20 · tab:supp_global_primary"
+    }
+  ]
+}

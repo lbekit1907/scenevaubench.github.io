@@ -1,0 +1,11 @@
+[
+  {"id":"auroc","label":"AUROC","group":"Detection & localization","direction":"desc","definition":"Frame-micro area under the ROC curve, pooled within each dataset without per-video score normalization."},
+  {"id":"ap","label":"AP","group":"Detection & localization","direction":"desc","definition":"Frame-micro average precision, pooled within each dataset."},
+  {"id":"seg05","label":"Seg@0.5","group":"Detection & localization","direction":"desc","definition":"Recall of annotated events matched by merged positive-verdict segments at temporal IoU 0.5."},
+  {"id":"bertr","label":"BERT-R","group":"Semantic understanding","direction":"desc","definition":"Baseline-rescaled BERTScore recall for selected captions. It is not a probability."},
+  {"id":"judgeq","label":"Judge-Q","group":"Semantic understanding","direction":"desc","definition":"Mean text-only judge correctness score on a 1–5 scale against human-verified reference captions."},
+  {"id":"judgesame","label":"Judge-Same","group":"Semantic understanding","direction":"desc","definition":"Fraction of annotated events whose selected caption identifies the same core anomaly as the reference."},
+  {"id":"judgef1","label":"Judge-F1","group":"Semantic understanding","direction":"desc","definition":"Macro-F1 over anomaly types derived by the judge from reference descriptions."},
+  {"id":"assert","label":"Assert","group":"Anomaly assertion","direction":"desc","definition":"Fraction of annotated events with at least one eligible positive anomaly verdict."},
+  {"id":"false","label":"False","group":"Anomaly assertion","direction":"asc","definition":"Fraction of normal prediction windows with a positive verdict; lower is better. This is not frame-level FPR."}
+]

@@ -1,0 +1,6 @@
+[
+  {"id":"avenue","name":"Avenue","videos":21,"frames":15324,"events":47,"description":"Pedestrian walkway scenes with unusual motion and behavior."},
+  {"id":"shanghaitech","name":"ShanghaiTech","videos":107,"frames":40791,"events":130,"description":"Campus surveillance scenes with varied crowd and activity patterns."},
+  {"id":"streetscene","name":"StreetScene","videos":35,"frames":146410,"events":205,"description":"Street and sidewalk scenes where location and traffic context matter."},
+  {"id":"complexvad","name":"ComplexVAD","videos":113,"frames":1609020,"events":122,"description":"Multi-object scenes with interactions and contextual anomalies."}
+]
