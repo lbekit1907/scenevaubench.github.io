@@ -1,6 +1,6 @@
 # SceneVAU-Bench website
 
-Static, dependency-free website source for the initial SceneVAU-Bench preview. It contains an Overview, interactive Leaderboard and Analytics pages, plus truthful Coming Soon pages for Datasets, Library & Docs, and Method Submission. The site is **not publicly deployed by this repository change**.
+Static, dependency-free website source for SceneVAU-Bench. It contains an Overview, interactive Leaderboard and Analytics pages, plus truthful Coming Soon pages for Datasets, Library & Docs, and Method Submission. Pushes to `main` validate and publish the site through GitHub Actions.
 
 ## Run locally
 
@@ -22,7 +22,7 @@ Open `http://127.0.0.1:4321/`. `npm run dev` builds once and serves `dist/`; aft
 - `public/figures/motivation.png`: a rendered, publication-sized copy of manuscript Figure 1 for the local preview. The original PDF is not published.
 - `scripts/`: deterministic paper import, static build, local server and deployment allowlist checks.
 - `tests/`: coverage, landmark score and ranking checks.
-- `.github/workflows/site.yml`: validation on push/PR and a **manual, gated** Pages deployment job.
+- `.github/workflows/site.yml`: validation on pushes and pull requests; automatic Pages deployment after successful `main` pushes.
 
 The supplied `starter.zip`, `docs/`, `paper/`, and `private/` remain local and ignored. The original starter README was retained at `private/starter-README.md`. `dist/` is generated from an explicit file allowlist; it cannot inherit private source files through a blanket copy. Do not force-add ignored source material.
 
@@ -34,18 +34,17 @@ The site reports published values to their three-decimal source precision. It do
 
 Metric interpretation follows paper Section 4 and Appendix C. AUROC/AP pool frames within each dataset; semantic captions are selected using reference event intervals; Judge metrics are text-only reference agreement; Assert uses events while False uses normal prediction windows. The site labels all rows as paper evaluations. It has no container-verified submissions, spatial scores, event-level artifacts, downloads, evaluator, package or upload service.
 
-## Deployment preparation and release gate
+## Deployment
 
-The Git remote points to `scenevaubench/scenevaubench.github.io`, matching the proposed root Pages URL. The workflow only validates on normal pushes and pull requests. The deploy job runs only on a manual `workflow_dispatch` from `main` with input `PUBLISH`, after validation, and targets the `public-release` GitHub Environment. Before any public release, maintainers must explicitly approve publication, configure that environment with required reviewers, and set Pages to **GitHub Actions** as its source. Do not run the manual deploy job until then.
+The Git remote points to `scenevaubench/scenevaubench.github.io`, matching the root Pages URL. Pages uses **GitHub Actions** as its publishing source. Every push to `main` runs validation, builds and checks an allowlisted `dist/` artifact, then deploys it to the `github-pages` environment. Pull requests validate without deploying. A failed validation or build blocks publication.
 
-Release decisions still needed:
+Content details still to confirm before adding them to the site:
 
-1. Confirm double-blind timing and author/affiliation visibility, plus permission to redistribute manuscript Figure 1.
-2. Confirm a public paper URL or permission to host the PDF, citation metadata (venue/year/identifier), contact display and verified code links. No paper PDF or unverified link is in the public build.
-3. Approve the provisional visual direction and Judge-Same default sort.
+1. Public paper URL or permission to host the PDF, and citation metadata (venue/year/identifier).
+2. Contact display and verified method code links. No paper PDF or unverified link is in the public build.
 
 The manuscript introduction mentions 16 configurations, while Table 3, Table 20 and Appendix B.1 define 15 distinct configurations after excluding a duplicate and smoothed variants. The site uses those 15. The four-dataset inventory and table values were checked against the compiled manuscript; this wording discrepancy remains for maintainer review.
 
 The implementation uses a small Node static generator and native SVG charts instead of the proposed Astro/React/charting stack. This keeps the launch build free of third-party runtime and package dependencies; its public data and routes remain separate from the future annotation and evaluator contracts.
 
-After approval and deployment, verify the six direct routes, assets, charts, exports and 404 page at the HTTPS site. To roll back, redeploy the last approved commit via the same manual workflow. Never enable branch-based Pages publishing of the source tree.
+After each push, verify the six direct routes, assets, charts, exports and 404 page at the HTTPS site. To roll back, revert the problematic commit and push the revert so the previous content is rebuilt and deployed. Keep Pages on GitHub Actions rather than branch-based publishing of the source tree.
