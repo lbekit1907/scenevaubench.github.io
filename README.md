@@ -1,6 +1,6 @@
 # SceneVAU-Bench website
 
-Static, dependency-free website source for SceneVAU-Bench. It contains an Overview, interactive Leaderboard and Analytics pages, plus truthful Coming Soon pages for Datasets, Library & Docs, and Method Submission. Pushes to `main` validate and publish the site through GitHub Actions.
+Static, dependency-free website source for SceneVAU-Bench. It contains an Overview, interactive Leaderboard and Analytics pages, truthful Coming Soon pages for Datasets and Library & Docs, and a draft Method Submission page describing the planned Docker-based, maintainer-run evaluation (its input, output, runtime and manifest formats are placeholders until defined). Pushes to `main` validate and publish the site through GitHub Actions.
 
 ## Run locally
 
