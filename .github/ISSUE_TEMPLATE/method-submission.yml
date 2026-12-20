@@ -1,0 +1,92 @@
+name: Method submission
+description: Submit a containerized method for maintainer evaluation on SceneVAU-Bench.
+title: "[Submission] <method name>"
+labels: ["submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for submitting to SceneVAU-Bench. Please read the [submission page](https://scenevaubench.github.io/submit/) first.
+
+        The maintainers pull your image, run it on the test split and compute every metric with the official evaluator. Test annotations are not shared. Results are published on the leaderboard as maintainer-evaluated after review.
+
+        **Submissions are accepted only once the container interface on the submission page is final.**
+  - type: input
+    id: method-name
+    attributes:
+      label: Method name
+      description: The name to show on the leaderboard.
+      placeholder: e.g. MyVAD
+    validations:
+      required: true
+  - type: input
+    id: authors
+    attributes:
+      label: Authors and affiliations
+      placeholder: e.g. A. Author (University), B. Author (Lab)
+    validations:
+      required: true
+  - type: input
+    id: contact
+    attributes:
+      label: Contact email
+      description: Used only if the maintainers need to reach you about this submission. Leave blank to be contacted through this issue.
+  - type: dropdown
+    id: method-type
+    attributes:
+      label: Method type
+      options:
+        - Published approach
+        - New method (unpublished)
+        - Zero-shot baseline
+    validations:
+      required: true
+  - type: input
+    id: paper
+    attributes:
+      label: Paper link
+      description: arXiv, venue page or DOI. Leave blank if there is no paper yet.
+  - type: input
+    id: code
+    attributes:
+      label: Code link
+      description: Public repository, if available.
+  - type: input
+    id: image
+    attributes:
+      label: Container image
+      description: Full image reference pinned by digest, from a public registry (Docker Hub, GitHub Container Registry, etc.).
+      placeholder: docker.io/org/method@sha256:...
+    validations:
+      required: true
+  - type: textarea
+    id: models
+    attributes:
+      label: Models and training data
+      description: Backbone and language models used, and any data the method was trained or tuned on.
+    validations:
+      required: true
+  - type: textarea
+    id: resources
+    attributes:
+      label: Expected resources
+      description: GPU type and memory, and approximate run time for the full test split.
+      placeholder: e.g. 1× 24 GB GPU, about 6 hours
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Additional notes
+      description: Anything the maintainers should know to run the image.
+  - type: checkboxes
+    id: agreements
+    attributes:
+      label: Confirmations
+      options:
+        - label: The image follows the input and output format on the submission page.
+          required: true
+        - label: The image runs without network access and does not use test annotations.
+          required: true
+        - label: The maintainers may run this image and publish its results on the leaderboard.
+          required: true

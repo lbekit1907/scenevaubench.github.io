@@ -33,3 +33,4 @@
 @media(max-width:1050px){.spec-steps{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:800px){.spec-steps,.spec-grid,.spec-notes{margin-left:0}}
 @media(max-width:560px){.spec-steps,.spec-grid{grid-template-columns:1fr}}
+.coming-aside-foot a,.section-note a{color:var(--teal);font-weight:700}
